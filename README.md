@@ -1,3 +1,5 @@
+# ExpenseTrackerApp
+Personal Expense Tracker Python Project
 # Personal Expense Tracker
 
 ## Project Overview
