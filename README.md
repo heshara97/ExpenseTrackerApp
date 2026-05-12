@@ -77,21 +77,60 @@ python main.py
 ## Open Source Libraries Used
 
 ### Pandas
-Used for:
-- reading CSV files
-- data analysis
-- summaries and calculations
 
-Website:
+Purpose:
+Used for reading CSV files, storing financial data, and performing financial calculations and summaries.
+
+Official Website:
 https://pandas.pydata.org/
 
-### Matplotlib
-Used for:
-- generating graphs and charts
-- expense visualization
+Software License:
+BSD 3-Clause License
 
-Website:
+---
+
+### Matplotlib
+
+Purpose:
+Used for generating expense charts and data visualizations.
+
+Official Website:
 https://matplotlib.org/
+
+Software License:
+Matplotlib License (PSF-based license)
+
+---
+
+### CSV Module
+
+Purpose:
+Used for handling CSV file operations in Python.
+
+Official Website:
+https://docs.python.org/3/library/csv.html
+
+Software License:
+Python Software Foundation License
+
+---
+
+### OS Module
+
+Purpose:
+Used for checking file existence and file handling operations.
+
+Official Website:
+https://docs.python.org/3/library/os.html
+
+Software License:
+Python Software Foundation License
+
+
+
+
+
+
 
 ---
 
